@@ -2,5 +2,6 @@ langchain
 langchain-core
 langchain-huggingface
 langchain-groq
+langgraph
 streamlit
 dotenv
